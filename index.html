@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Application</title>
+  <style>
+    body {
+      background-color: #002147;
+      color: white;
+      font-family: Arial;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      width: 350px;
+    }
+    input, select, button, textarea {
+      width: 90%;
+      margin: 8px;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      font-size: 15px;
+    }
+    textarea {
+      resize: none;
+      height: 60px;
+    }
+    button {
+      background: #ffcc00;
+      color: black;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+ 
+
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h2>Job Application</h2>
+    <input type="text" id="name" placeholder="Full Name"><br>
+    <input type="number" id="age" placeholder="Age"><br>
+    <select id="sex">
+      <option value="">Sex</option>
+      <option>Male</option>
+      <option>Female</option>
+    </select><br>
+    <input type="email" id="email" placeholder="Email"><br>
+    <input type="text" id="address" placeholder="Address"><br>
+    <input type="text" id="contact" placeholder="Contact Number"><br>
+    <select id="shift">
+      <option value="">Shift</option>
+      <option>Morning Shift</option>
+      <option>Night Shift</option>
+    </select><br>
+    <select id="Character">
+      <option value="">Character</option>
+      <option>Michael Afton</option>
+      <option>mike schmidt</option>
+    </select><br>
+    <textarea id="about" placeholder="Tell us about yourself"></textarea><br>
+    <button onclick="submitForm()">Submit</button>
+    <p id="msg"></p>
+  </div>
+
+   <script>
+      function submitForm() {
+         // optional message before redirect
+         document.getElementById("msg").innerText = "Welcome to Fazbear Entertainment.";
+
+         
+         setTimeout(function() {
+            window.location.href = "https://freddy-fazbears-pizza.fandom.com/wiki/Fazbear_Entertainment,_Inc."; 
+         }, 2000);
+      }
+   </script>
+
+</body>
+</html>
